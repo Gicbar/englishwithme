@@ -190,8 +190,94 @@ const a2Cards: RawCard[] = [
   { id: "a2-ff8", en: "college", es: "universidad (en EE.UU.) (¡no es 'colegio', eso es 'school'!)", theme: "essential" },
 ];
 
+// --- Nivel B1: narrar en varios tiempos, matizar una opinión, vocabulario
+// de actualidad, trabajo, salud, relaciones y tecnología — el escalón
+// "usuario independiente" del CEFR.
+const b1Cards: RawCard[] = [
+  // Present perfect vs past simple (contraste más fino), modales de deducción
+  { id: "B1-1", en: "I've never been to Japan", es: "nunca he estado en Japón (experiencia, sin fecha)", theme: "grammar" },
+  { id: "B1-2", en: "I went to Japan in 2019", es: "fui a Japón en 2019 (momento específico)", theme: "grammar" },
+  { id: "B1-3", en: "he must have left already", es: "debe haberse ido ya (deducción sobre el pasado)", theme: "grammar" },
+  { id: "B1-4", en: "she might have forgotten", es: "puede que se le haya olvidado", theme: "grammar" },
+  { id: "B1-5", en: "that can't be true", es: "eso no puede ser verdad", theme: "grammar" },
+  { id: "B1-6", en: "if I were you, I would...", es: "si yo fuera tú, yo...", theme: "grammar" },
+  { id: "B1-7", en: "you'd better + verb", es: "más te vale... / sería mejor que...", theme: "grammar" },
+
+  // Conectores de matiz
+  { id: "B1-8", en: "although / even though", es: "aunque", theme: "phrases" },
+  { id: "B1-9", en: "whereas / while", es: "mientras que (contraste)", theme: "phrases" },
+  { id: "B1-10", en: "nevertheless / nonetheless", es: "sin embargo / no obstante", theme: "phrases" },
+  { id: "B1-11", en: "on the other hand", es: "por otro lado", theme: "phrases" },
+  { id: "B1-12", en: "as for / regarding", es: "en cuanto a / respecto a", theme: "phrases" },
+  { id: "B1-13", en: "overall", es: "en general, en conjunto", theme: "phrases" },
+
+  // News / media
+  { id: "B1-14", en: "the news / a news article", es: "las noticias / un artículo de noticias", theme: "essential" },
+  { id: "B1-15", en: "according to", es: "según, de acuerdo con", theme: "phrases" },
+  { id: "B1-16", en: "a survey / a poll", es: "una encuesta", theme: "essential" },
+  { id: "B1-17", en: "society", es: "la sociedad", theme: "essential" },
+
+  // Environment
+  { id: "B1-18", en: "the environment / climate", es: "el medio ambiente / el clima", theme: "essential" },
+  { id: "B1-19", en: "pollute / recycle", es: "contaminar / reciclar", theme: "essential" },
+  { id: "B1-20", en: "sustainable / renewable", es: "sostenible / renovable", theme: "essential" },
+  { id: "B1-21", en: "global warming", es: "el calentamiento global", theme: "essential" },
+  { id: "B1-22", en: "save energy", es: "ahorrar energía", theme: "essential" },
+
+  // Personality
+  { id: "B1-23", en: "outgoing / shy", es: "extrovertido / tímido", theme: "essential" },
+  { id: "B1-24", en: "ambitious / lazy", es: "ambicioso / perezoso", theme: "essential" },
+  { id: "B1-25", en: "patient / stubborn", es: "paciente / terco", theme: "essential" },
+  { id: "B1-26", en: "honest / straightforward", es: "honesto / franco", theme: "essential" },
+  { id: "B1-27", en: "sensitive / generous", es: "sensible / generoso", theme: "essential" },
+
+  // Travel / logistics
+  { id: "B1-28", en: "book a hotel / a flight", es: "reservar un hotel / un vuelo", theme: "essential" },
+  { id: "B1-29", en: "accommodation", es: "el alojamiento", theme: "essential" },
+  { id: "B1-30", en: "customs / passport", es: "la aduana / el pasaporte", theme: "essential" },
+  { id: "B1-31", en: "an itinerary", es: "un itinerario", theme: "essential" },
+  { id: "B1-32", en: "cancel / postpone", es: "cancelar / posponer", theme: "essential" },
+
+  // Work
+  { id: "B1-33", en: "a contract / salary", es: "un contrato / el salario", theme: "essential" },
+  { id: "B1-34", en: "training / an internship", es: "una capacitación / una pasantía", theme: "essential" },
+  { id: "B1-35", en: "a colleague / the boss", es: "un colega / el jefe", theme: "essential" },
+  { id: "B1-36", en: "apply for a job", es: "postularse a un empleo", theme: "essential" },
+  { id: "B1-37", en: "quit / get fired", es: "renunciar / ser despedido", theme: "essential" },
+
+  // Health
+  { id: "B1-38", en: "an illness / a symptom", es: "una enfermedad / un síntoma", theme: "essential" },
+  { id: "B1-39", en: "take care of yourself / recover", es: "cuidarse / recuperarse", theme: "essential" },
+  { id: "B1-40", en: "make a doctor's appointment", es: "pedir cita con el médico", theme: "essential" },
+  { id: "B1-41", en: "a prescription", es: "una receta médica", theme: "essential" },
+
+  // Relationships
+  { id: "B1-42", en: "argue / make up", es: "pelearse / reconciliarse", theme: "essential" },
+  { id: "B1-43", en: "trust / respect", es: "la confianza / el respeto", theme: "essential" },
+  { id: "B1-44", en: "fall in love with", es: "enamorarse de", theme: "essential" },
+  { id: "B1-45", en: "break up / get married", es: "romper / casarse", theme: "essential" },
+
+  // Technology / social media
+  { id: "B1-46", en: "download / post", es: "descargar / publicar", theme: "essential" },
+  { id: "B1-47", en: "a social network", es: "una red social", theme: "essential" },
+  { id: "B1-48", en: "online safety", es: "la seguridad en línea", theme: "essential" },
+  { id: "B1-49", en: "share / comment", es: "compartir / comentar", theme: "essential" },
+
+  // Expresiones B1 de alta frecuencia
+  { id: "B1-50", en: "it seems that / apparently", es: "parece que / al parecer", theme: "phrases" },
+  { id: "B1-51", en: "realize / notice", es: "darse cuenta de / notar", theme: "essential" },
+  { id: "B1-52", en: "tend to", es: "tender a", theme: "essential" },
+  { id: "B1-53", en: "it's better to / I'd rather", es: "es mejor... / prefiero...", theme: "phrases" },
+  { id: "B1-54", en: "have to / need to", es: "tener que / necesitar", theme: "phrases" },
+  { id: "B1-55", en: "little by little / gradually", es: "poco a poco / gradualmente", theme: "phrases" },
+];
+
 function withLevel(level: Level) {
   return (c: RawCard): Card => ({ ...c, level });
 }
 
-export const seedCards: Card[] = [...a1Cards.map(withLevel("A1")), ...a2Cards.map(withLevel("A2"))];
+export const seedCards: Card[] = [
+  ...a1Cards.map(withLevel("A1")),
+  ...a2Cards.map(withLevel("A2")),
+  ...b1Cards.map(withLevel("B1")),
+];

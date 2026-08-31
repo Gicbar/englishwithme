@@ -36,4 +36,14 @@ export const seedSentences: Sentence[] = [
   { id: "st28", en: "In my opinion, English is easier than French.", es: "En mi opinión, el inglés es más fácil que el francés.", theme: "phrases", level: "A2", source: "Uso cotidiano" },
   { id: "st29", en: "I realized I forgot my password again.", es: "Me di cuenta de que olvidé mi contraseña otra vez.", theme: "essential", level: "A2", source: "Falsos amigos" },
   { id: "st30", en: "I look forward to attending the meeting tomorrow.", es: "Tengo ganas de asistir a la reunión mañana.", theme: "phrases", level: "A2", source: "Falsos amigos" },
+
+  // --- Nivel B1 ---
+  { id: "st31", en: "I've never been to Japan, but I went to Korea in 2019.", es: "Nunca he estado en Japón, pero fui a Corea en 2019.", theme: "grammar", level: "B1", source: "Uso cotidiano" },
+  { id: "st32", en: "He's not answering his phone, he must have left already.", es: "No contesta el teléfono, debe haberse ido ya.", theme: "grammar", level: "B1", source: "Uso cotidiano" },
+  { id: "st33", en: "If I were you, I would apply for that job.", es: "Si yo fuera tú, me postularía a ese empleo.", theme: "grammar", level: "B1", source: "Uso cotidiano" },
+  { id: "st34", en: "Although it's raining, we decided to go out anyway.", es: "Aunque está lloviendo, decidimos salir de todos modos.", theme: "phrases", level: "B1", source: "Uso cotidiano" },
+  { id: "st35", en: "According to the news, the climate is changing faster than expected.", es: "Según las noticias, el clima está cambiando más rápido de lo esperado.", theme: "essential", level: "B1", source: "Uso cotidiano" },
+  { id: "st36", en: "She's an honest person who tends to work too much.", es: "Es una persona honesta que tiende a trabajar demasiado.", theme: "essential", level: "B1", source: "Uso cotidiano" },
+  { id: "st37", en: "They argued, but they made up the next day.", es: "Se pelearon, pero se reconciliaron al día siguiente.", theme: "essential", level: "B1", source: "Uso cotidiano" },
+  { id: "st38", en: "You'd better see a doctor before it gets worse.", es: "Más te vale ver a un médico antes de que empeore.", theme: "grammar", level: "B1", source: "Uso cotidiano" },
 ];

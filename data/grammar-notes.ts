@@ -168,6 +168,62 @@ const a2Notes: RawNote[] = [
   },
 ];
 
+// --- Nivel B1 ---
+const b1Notes: RawNote[] = [
+  {
+    id: "g-present-perfect-vs-past",
+    title: "Present perfect vs past simple",
+    wrong: "I went to Japan three times. (sin fecha, hablando de experiencia)",
+    right: "I've been to Japan three times.",
+    why: "El español no distingue esto — 'he ido' y 'fui' se mezclan según la región. En inglés: present perfect (have/has + participio) para experiencias sin fecha concreta o que conectan con el presente ('I've been to Japan'). Past simple para un momento específico y terminado ('I went to Japan in 2019'). Si aparece una fecha/momento exacto, casi siempre es past simple.",
+    cardIds: ["B1-1", "B1-2"],
+    drills: [
+      { prompt: "I ___ (never/be) to Japan. (experiencia, sin fecha)", answers: ["have never been", "never have been", "'ve never been"] },
+      { prompt: "I ___ (go) to Japan in 2019. (fecha específica)", answers: ["went"] },
+      { prompt: "She ___ (already/finish) her homework. (conecta con el presente)", answers: ["has already finished", "already has finished", "'s already finished"] },
+    ],
+  },
+  {
+    id: "g-modals-deduction",
+    title: "Modales de deducción: must have / might have / can't have",
+    wrong: "He is late, he have an accident. (sin verbo modal)",
+    right: "He's late, he must have had an accident.",
+    why: "Para deducir algo sobre el pasado sin estar 100% seguro, se usa modal + have + participio: 'must have' (casi seguro que sí), 'might/could have' (es posible), 'can't have' (casi seguro que no). No se conjuga el verbo principal — siempre queda en participio.",
+    cardIds: ["B1-3", "B1-4", "B1-5"],
+    drills: [
+      { prompt: "He's not answering, he ___ have left already. (deducción fuerte: debe)", answers: ["must"] },
+      { prompt: "She ___ have forgotten, I'm not sure. (posibilidad: puede que)", answers: ["might", "could"] },
+      { prompt: "That ___ have been him, he was in Peru that day. (imposibilidad: no puede)", answers: ["can't", "cannot"] },
+    ],
+  },
+  {
+    id: "g-conditional-2",
+    title: "Second conditional: if + past simple, would + verbo",
+    wrong: "If I am you, I will study more. (mezcla tiempos reales con hipótesis)",
+    right: "If I were you, I would study more.",
+    why: "Para situaciones hipotéticas o poco probables en el presente/futuro, se usa 'if + past simple, ... would + infinitivo'. Con el verbo 'to be' en la parte del 'if', lo correcto es 'were' para todas las personas (if I were, if he were), no 'was' — aunque en habla informal se oye 'was'.",
+    cardIds: ["B1-6"],
+    drills: [
+      { prompt: "If I ___ you, I would ask for help. (were/hipotético)", answers: ["were"] },
+      { prompt: "If she had more time, she ___ (travel) more.", answers: ["would travel"] },
+      { prompt: "If it rained, we ___ (stay) home.", answers: ["would stay"] },
+    ],
+  },
+  {
+    id: "g-relative-clauses",
+    title: "Pronombres relativos: who / which / that / whose",
+    wrong: "The man which called you is my brother.",
+    right: "The man who called you is my brother.",
+    why: "'who' se usa para personas (the man who...). 'which' se usa para cosas (the book which...). 'that' puede reemplazar a los dos en frases informales/restrictivas (the man that... / the book that...). 'whose' indica posesión (the man whose car...).",
+    cardIds: [],
+    drills: [
+      { prompt: "The woman ___ works with me is from Chile. (persona)", answers: ["who", "that"] },
+      { prompt: "The book ___ is on the table is mine. (cosa)", answers: ["which", "that"] },
+      { prompt: "That's the man ___ car was stolen. (posesión)", answers: ["whose"] },
+    ],
+  },
+];
+
 function withLevel(level: Level) {
   return (n: RawNote): GrammarNote => ({ ...n, level });
 }
@@ -175,4 +231,5 @@ function withLevel(level: Level) {
 export const grammarNotes: GrammarNote[] = [
   ...a1Notes.map(withLevel("A1")),
   ...a2Notes.map(withLevel("A2")),
+  ...b1Notes.map(withLevel("B1")),
 ];
